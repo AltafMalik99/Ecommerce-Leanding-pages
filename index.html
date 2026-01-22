@@ -6,130 +6,104 @@
 <title>Dayside Fine Jewelry</title>
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-
 </head>
 <body>
 
-<!-- Navbar section 1  start-->
+<!-- Navbar -->
 <nav class="navbar">
-    <div class="logo">DAYSIDE FINE JEWELRY</div>
-    <ul class="main-nav">
-        <li><a href="navbar">Home</a></li>
-        <li><a href="#">Shop</a></li>
-        <li><a href="#">About</a></li>
-        <li><a href="#">Contact</a></li>
-        <li><a href="#">sing</a></li>
-        <li><a href="#">login</a></li>
-        <i class="fa-solid fa-cart-shopping"></i>
-    </ul>
+  <div class="logo" id="logo">
+    <span class="logo-full">DAYSIDE FINE JEWELRY</span>
+    <span class="logo-short">DAYSIDE FINE JEWELRY</span>
+  </div>
+  <div class="menu-toggle" onclick="toggleMenu()">
+    <i class="fa-solid fa-bars"></i>
+  </div>
+  <ul class="main-nav">
+    <li><a href="#">Home</a></li>
+    <li><a href="#">Shop</a></li>
+    <li><a href="#">About</a></li>
+    <li><a href="#">Contact</a></li>
+    <li><a href="#">Sign in</a></li>
+    <li><a href="#">Login</a></li>
+    <i class="fa-solid fa-cart-shopping"></i>
+  </ul>
 </nav>
 
-
-<!-- navber section 1 end -->
-
-
-<!-- Hero Image section 2... start -->
-
+<!-- Hero Section -->
 <section class="hero">
-    <img id="hero-img" src="./images/header-main-image.png" alt="Jewelry" onclick="changeImage()">
+  <img id="hero-img" src="./images/header-main-image.png" alt="Jewelry" onclick="changeImage()">
 </section>
 
-<!-- card Shop by Jewelry Type scetion 3.. start -->
+<!-- Shop Cards -->
 <section class="shop">
-    <h2>SHOP BY JEWELRY TYPE</h2>
-    <div class="cards">
-        <div class="card" onclick="cardAlert('Rings')">
-            <img src="./images/seond-nav-fi.png" alt="Ring">
-            <p>EARRINGS</p>
-        </div>
-        <div class="card" onclick="cardAlert('Necklaces')">
-            <img src="./images/section-1-img-2.png" alt="Necklace">
-            <p>NECKLACSE</p>
-        </div>
-        <div class="card" onclick="cardAlert('Bracelets')">
-            <img src="./images/section-1-img-1.png" alt="Bracelet">
-            <p>ENGAGEMENT RINGS</p>
-        </div>
-        <div class="card" onclick="cardAlert('Earrings')">
-            <img src="./images/section-1-img-3.png" alt="Earrings">
-            <p>RINGS</p>
-        </div>
-
-        <div class="card" onclick="cardAlert('Earrings')">
-            <img src="./images/section-1-img-4.png" alt="Earrings">
-            <p>BRACELETS</p>
-        </div>
-
+  <h2>SHOP BY JEWELRY TYPE</h2>
+  <div class="cards">
+    <div class="card" onclick="cardAlert('Earrings')">
+      <img src="./images/seond-nav-fi.png" class="card-img" data-original="./images/seond-nav-fi.png" data-hover="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfyfRbz6y77use-4ByS2JQS26-mYUtJcfMog&s" alt="Earrings">
+      <p>EARRINGS</p>
     </div>
+    <div class="card" onclick="cardAlert('Necklaces')">
+      <img src="./images/section-1-img-2.png" class="card-img" data-original="./images/section-1-img-2.png" data-hover="https://www.efcollection.com/cdn/shop/products/EF-60418-YG-FullCut-DiamondHeart-Choker-Necklace_1969x1969.jpg?v=1673459454" alt="Necklace">
+      <p>NECKLACE</p>
+    </div>
+    <div class="card" onclick="cardAlert('Bracelets')">
+      <img src="./images/section-1-img-1.png" class="card-img" data-original="./images/section-1-img-1.png" data-hover="https://kinclimg9.bluestone.com/f_jpg,c_scale,w_828,q_80,b_rgb:f0f0f0/giproduct/BICM0339R06_YAA18DIG6XXXXXXXX_ABCD00-PICS-00001-1024-68695.png" alt="Bracelet">
+      <p>ENGAGEMENT RINGS</p>
+    </div>
+    <div class="card" onclick="cardAlert('Rings')">
+      <img src="./images/section-1-img-3.png" class="card-img" data-original="./images/section-1-img-3.png" data-hover="https://www.brilliance.com/sites/default/files/engagement-rings/classic-solitaire-engagement-ring-white-gold-2-5-mm/1whiterenderingclassicsolitaireengagementringinwhitegoldtop.jpg" alt="Rings">
+      <p>RINGS</p>
+    </div>
+    <div class="card" onclick="cardAlert('Bracelets')">
+      <img src="./images/section-1-img-4.png" class="card-img" data-original="./images/section-1-img-4.png" data-hover="https://images-na.ssl-images-amazon.com/images/I/51hv34go7DL.jpg" alt="Bracelets">
+      <p>BRACELETS</p>
+    </div>
+  </div>
 </section>
 
-
-<!-- section 3 end -->
-
-
-
-<!-- hand crafted.. section 4 -->
-
+<!-- Handcrafted Section -->
 <section class="hero-section">
-        <div class="content-side">
-            <h1>HAND CRAFTED <br> FINE PIECES.</h1>
-            <p>We also firmly believed that our customers deserved more choices, straightforward information and legendary service.</p>
-            <a href="#" class="btn-learn">LEARN MORE</a>
-        </div>
-        <div class="image-side">
-            <img src="./images/blue-section.png" alt="Jewelry Crafting">
-        </div>
-    </section>
-
-
-<!-- section 4 end .. -->
-
-
-
-<!-- OUR LATEST JEWELRY section 5 start -->
-
-<br>
+  <div class="content-side">
+    <h1>HAND CRAFTED <br> FINE PIECES.</h1>
+    <p>We also firmly believed that our customers deserved more choices, straightforward information and legendary service.</p>
+    <a href="#" onclick="alert('welcome sir')"  class="btn-learn">LEARN MORE</a>
+  </div>
+  <div class="image-side">
+    <img src="./images/blue-section.png" alt="Jewelry Crafting">
+  </div>
+</section>
 
 <!-- Latest Jewelry -->
 <section class="latest">
-    <h2>OUR LATEST JEWELRY</h2>
-    <div class="latest-cards">
-        <img src="././images/woman-6.png" alt="Item1">
-        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuPTmMtJLHGYzk4Wt1zHWmePFKlIdAJX_h-Q&s" alt="Item2" onclick="">
-        <img src="./images/woman-4.png" alt="Item3">
-    </div>
+  <h2>OUR LATEST JEWELRY</h2>
+  <div class="latest-cards">
+    <img src="./images/woman-6.png" alt="Item1">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuPTmMtJLHGYzk4Wt1zHWmePFKlIdAJX_h-Q&s" alt="Item2">
+    <img src="./images/woman-4.png" alt="Item3">
+  </div>
 </section>
-<button class="view-galler">view galler</button>
+<button class="view-galler" onclick="alert('Welcome')">View Gallery</button>
 
-<!-- section 5 end  -->
-
-
-
-
-<!-- Customer Reviews Section  section 6-->
+<!-- Customer Reviews -->
 <section class="reviews">
   <h2>CUSTOMER REVIEWS</h2>
   <div class="reviews-container">
     <div class="review-card">
-      <p class="quote">
-        Great variety of cuts and amazing customer service. Helped to find the perfect ring and helped me to personalize it a little more.”</p>
+      <p class="quote">Great variety of cuts and amazing customer service. Helped to find the perfect ring and helped me to personalize it a little more</p>
       <p class="author">- Nco Jones</p>
     </div>
     <div class="review-card">
-      <p class="quote">What an amazing shopping experience! I tried other jewelers and didn’t find anything I liked. Thank you so much.”</p>
+      <p class="quote">What an amazing shopping experience! I tried other jewelers and didn’t find anything I liked. Thank you so much</p>
       <p class="author">- Tracy Wills</p>
     </div>
     <div class="review-card">
-      <p class="quote">Great quality, and showed they can work through a problem and maintain excellent customer service!!”</p>
+      <p class="quote">Great quality, and showed they can work through a problem and maintain excellent customer service!!</p>
       <p class="author">- Susana Santos</p>
     </div>
   </div>
 </section>
 
-
-
-<!-- Our Services Section   scetion 7 -->
-
+<!-- Services -->
 <section class="services">
   <h2>OUR SERVICES</h2>
   <div class="services-container">
@@ -151,63 +125,34 @@
   </div>
 </section>
 
-
-<!-- section 7 end-->
-
-
-<!-- stay in touch  section start 8 -->
-
+<!-- Footer -->
 <section class="footer-area">
-
-  <!-- Subscribe Box -->
   <div class="subscribe-box">
     <img src="./images/section-7.png" alt="Ring">
-
     <div class="subscribe-text">
       <h2>STAY IN TOUCH?</h2>
-      <p>Subscribe to get special offers, free giveaways,<br>
-      and once-in-a-lifetime deals.</p>
+      <p>Subscribe to get special offers, free giveaways,<br>and once-in-a-lifetime deals.</p>
       <button>SUBSCRIBE</button>
     </div>
   </div>
 
-  <!-- Footer Links scetion 9.. -->
   <div class="footer-links">
-    <div>
-      <h4>Product</h4>
-      <p>Privacy Policy</p>
-      <p>Terms of Service</p>
-      <p>FAQ</p>
-    </div>
-
-    <div>
-      <h4>Resources</h4>
-      <p>Documentation</p>
-      <p>Case Studies</p>
-    </div>
-
-    <div>
-      <h4>Company</h4>
-      <p>About Us</p>
-      <p>Contact Us</p>
-    </div>
+    <div><h4>Product</h4><p>Privacy Policy</p><p>Terms of Service</p><p>FAQ</p></div>
+    <div><h4>Resources</h4><p>Documentation</p><p>Case Studies</p></div>
+    <div><h4>Company</h4><p>About Us</p><p>Contact Us</p></div>
   </div>
 
-  <!-- Bottom -->
   <div class="footer-bottom">
     <span>© Muhammad Altaf Malik™ 2026</span>
     <div class="social">
       <i class="fa-brands fa-facebook-f"></i>
       <i class="fa-brands fa-instagram"></i>
-      <i class="fa-brands fa-github"></i>
-      <i class="fa-brands fa-linkedin-in"><a href=""></a></i>
-
+      <a href="https://github.com/AltafMalik99"><i class="fa-brands fa-github"></i></a>
+      <i class="fa-brands fa-linkedin-in"></i>
     </div>
   </div>
-
 </section>
 
-
-</body>
 <script src="apps.js"></script>
+</body>
 </html>
